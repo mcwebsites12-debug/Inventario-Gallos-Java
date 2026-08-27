@@ -6,10 +6,9 @@ import javafx.stage.Stage;
 import java.io.IOException;
 
 public class HelloController{
-    // Este método abrirá la nueva ventana
+
     public void abrirFormulario() {
         try {
-            // ¡Corregido el nombre exacto del archivo!
             FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("Formulario.fxml"));
             Parent root = fxmlLoader.load();
 
@@ -21,6 +20,6 @@ public class HelloController{
         } catch (IOException e) {
             e.printStackTrace();
         }
-    } // Cierra el método abrirFormulario
+    }
 
-}// Cierra la clase HelloController (¡Esta debe ser la última línea de tu archivo!)
+}

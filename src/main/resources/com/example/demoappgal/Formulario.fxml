@@ -23,14 +23,14 @@
       <TextField fx:id="txtCruzasLinea" promptText="Cruzas/Linea" />
       <TextField fx:id="txtHijos" promptText=" Hijos (Ej: 1,2,3,4)" />
       <TextField fx:id="txtPorHijos" promptText="Porcentaje de hijos ganadores" />
-      <TextField />
-      <TextArea prefHeight="82.0" prefWidth="376.0" />
-      <TextField />
-      <TextArea prefHeight="91.0" prefWidth="431.0" />
-      <TextField />
-      <TextField />
-      <CheckBox mnemonicParsing="false" text="Desechado" />
-      <CheckBox mnemonicParsing="false" text="Transmite Enfermedades" />
-      <Button mnemonicParsing="false" text="Gruardar" />
+      <TextField fx:id="txtCriadero" promptText="Criadero:" />
+      <TextArea fx:id="txtVacunasymedicamentos" prefHeight="82.0" prefWidth="376.0" promptText="Vaunas y medicamentos (Ej: texto,texto)" />
+      <TextField fx:id="txtHeridas" prefHeight="45.0" prefWidth="431.0" promptText="Heridas (Ej: texto,texto)" />
+      <TextArea fx:id="txtLugaresPeleas" prefHeight="91.0" prefWidth="431.0" promptText="Lugares de pelea (Ej: palenque, palenque, palenque):" />
+      <TextField fx:id="txtVecesPeleado" promptText="Veces Jugado:" />
+      <TextField fx:id="txtEdadJugado" promptText="Edad Jugado:" />
+      <CheckBox fx:id="chkDesechado" mnemonicParsing="false" text="Desechado" />
+      <CheckBox fx:id="chkTransmiteEnfermedades" mnemonicParsing="false" text="Transmite Enfermedades" />
+      <Button mnemonicParsing="false" text="Guardar" />
    </children>
 </VBox>
